@@ -1,5 +1,5 @@
 {
-  "registry_version": "2.12.0",
+  "registry_version": "2.13.0",
   "status": "canonical-approved",
   "approved_on": "2026-12-09",
   "purpose": "Canonical ordered keyword grammar for the DIO/ODI corpus and its derived public surfaces. It stabilizes lexical identity, preserves conceptual structure, and provides deterministic keyword projections for publications, product artefacts and page-level frontends.",
@@ -3921,6 +3921,179 @@
         "methodological publications": "The page indexes publication records associated with the methodology.",
         "DIO Measurement Methodology publications": "The page is the publication registry for the DIO Measurement Methodology site.",
         "provenance": "Publication versions and release states are recorded explicitly."
+      }
+    },
+    "reference-model-research-genealogy": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Public Research Genealogy frontend: distinct research objects, processes, publication manifestations, archive observations, lineage and provenance.",
+      "surface": {
+        "repository": "dan-beranek/dio-odi-reference-model",
+        "page_key": "research-genealogy",
+        "paths": [
+          "research-genealogy/index.html"
+        ],
+        "urls": [
+          "https://vocab.danielberanek.cz/research-genealogy/"
+        ],
+        "entity_id": "https://vocab.danielberanek.cz/research-genealogy/",
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [
+          "artificial intelligence"
+        ],
+        "C2_work_positioning": [
+          "DIO/ODI Research Genealogy",
+          "research object lineage",
+          "AI-assisted research outputs",
+          "publication manifestations",
+          "archive observations"
+        ],
+        "C3_reconstruction_mechanics": [
+          "referential continuity"
+        ],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "artificial intelligence": "The page explicitly records AI-generated intermediate outputs and AI-assisted research processes as part of the documented genealogy.",
+        "DIO/ODI Research Genealogy": "The page is the navigable public frontend for the DIO/ODI Research Genealogy Registry.",
+        "research object lineage": "The registry distinguishes underlying research objects, processes, derived artefacts and their typed relations.",
+        "AI-assisted research outputs": "AI outputs and exploratory AI-assisted processes are explicit object classes and subjects of the page.",
+        "publication manifestations": "The page distinguishes an underlying research output from its web, chat, application, document and presentation manifestations.",
+        "archive observations": "The page records archive captures as observations of representations, not as the creation dates of underlying works.",
+        "referential continuity": "The registry preserves links among distinct research objects and their manifestations without collapsing merely related records into one identity.",
+        "provenance": "Source records, archive captures, dates and typed relations are central parts of the Research Genealogy."
+      }
+    },
+    "reference-model-genealogical-foundations": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Interpretive narrative of the professional, intellectual, methodological and practical foundations from which DIO and ODI emerged.",
+      "surface": {
+        "repository": "dan-beranek/dio-odi-reference-model",
+        "page_key": "genealogical-foundations",
+        "paths": [
+          "research-genealogy/foundations/index.html"
+        ],
+        "urls": [
+          "https://vocab.danielberanek.cz/research-genealogy/foundations/"
+        ],
+        "entity_id": "https://vocab.danielberanek.cz/research-genealogy/foundations/#article",
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Genealogical Foundations of DIO/ODI",
+          "professional and intellectual history",
+          "communication and psychology",
+          "methodological formation",
+          "conceptual development"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": []
+      },
+      "term_rationales": {
+        "Genealogical Foundations of DIO/ODI": "The page's explicit subject is the formation of DIO and ODI from a series of professional, intellectual and practical foundations.",
+        "professional and intellectual history": "The narrative traces professional practice and academic inquiry as distinct but interacting historical sources.",
+        "communication and psychology": "Communication studies and psychology are explicitly identified as academic and intellectual foundations.",
+        "methodological formation": "The page describes how professional practice, research methods and academic inquiry contributed to the emergence of the approach.",
+        "conceptual development": "The page traces the cumulative articulation of recurring ideas into Digital Identity Optimization and the Ontology of Digital Identity."
+      }
+    },
+    "apps-directory-home": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Public directory of Daniel Beránek's applications and interfaces for agentic entity resolution and DIO/ODI reference infrastructure.",
+      "surface": {
+        "repository": "dan-beranek-apps/dan-beranek-apps.github.io",
+        "page_key": "apps-home",
+        "paths": [
+          "index.html"
+        ],
+        "urls": [
+          "https://apps.danielberanek.cz/"
+        ],
+        "entity_id": "https://apps.danielberanek.cz/#webpage",
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [
+          "artificial intelligence"
+        ],
+        "C2_work_positioning": [
+          "DIO/ODI application directory",
+          "Agentic Entity Resolution Guardrail Planner",
+          "DIO/ODI MCP service",
+          "read-only reference interface",
+          "developer tools for entity resolution"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [
+          "entity resolution"
+        ],
+        "C6_machine_readable_representation": []
+      },
+      "term_rationales": {
+        "artificial intelligence": "The directory includes an Agentic Entity Resolution Guardrail Planner, a design-time Agent Skill for AI-agent-proposed identity-changing operations.",
+        "DIO/ODI application directory": "The page is the top-level directory for the author's public applications and interfaces.",
+        "Agentic Entity Resolution Guardrail Planner": "The product is explicitly listed as one of the two public applications in the directory.",
+        "DIO/ODI MCP service": "The public read-only Model Context Protocol service is explicitly listed as the second directory entry.",
+        "read-only reference interface": "The MCP application is described as a public, stateless, read-only interface to versioned DIO/ODI reference data.",
+        "developer tools for entity resolution": "The directory's primary application is a developer-facing planner for agentic entity resolution workflows.",
+        "entity resolution": "Entity resolution is the explicit technical domain of the listed Guardrail Planner."
+      }
+    },
+    "mcp-privacy-policy": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Privacy policy for the public DIO/ODI MCP service, covering technical request processing, Cloudflare Workers logs, email correspondence and GDPR data-protection rights.",
+      "surface": {
+        "repository": "dan-beranek/dio-odi-mcp",
+        "page_key": "privacy-policy",
+        "paths": [
+          "/privacy/"
+        ],
+        "urls": [
+          "https://mcp.danielberanek.cz/privacy/"
+        ],
+        "entity_id": "https://mcp.danielberanek.cz/privacy/",
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "DIO/ODI MCP privacy policy",
+          "GDPR data protection notice",
+          "personal data processing",
+          "MCP request data",
+          "Cloudflare Workers logs",
+          "data protection rights"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": []
+      },
+      "term_rationales": {
+        "DIO/ODI MCP privacy policy": "The page is the privacy notice for the DIO/ODI MCP public service.",
+        "GDPR data protection notice": "The notice identifies GDPR rights and legal bases for processing as relevant to the service.",
+        "personal data processing": "The page explains technical, request-related and email data that may be processed by the operator and its infrastructure provider.",
+        "MCP request data": "The page explains how MCP operations and arguments supplied by a client are processed to return reference responses.",
+        "Cloudflare Workers logs": "The notice specifically documents Workers Logs, invocation metadata, retention and configuration boundaries.",
+        "data protection rights": "The page explains rights of access, rectification, erasure, restriction, objection and complaint."
       }
     }
   }
