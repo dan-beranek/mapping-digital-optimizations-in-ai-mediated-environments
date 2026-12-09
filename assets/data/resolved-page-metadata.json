@@ -7,9 +7,9 @@
   "keyword_registry": {
     "repository": "dan-beranek/dio-odi-reference-model",
     "path": "metadata/keywords.json",
-    "registry_version": "2.11.0",
+    "registry_version": "2.12.0",
     "status": "canonical-approved",
-    "sha256": "bd1c5f36b894329b1af65b3eea3905fdf8c2c05b6182a2bd11cdb16fce957114",
+    "sha256": "ba85c2626d376b4dccd7b4b86f0a0a928a5ed815bc960f52a90f5dc5c0a16f23",
     "source": "https://raw.githubusercontent.com/dan-beranek/dio-odi-reference-model/main/metadata/keywords.json",
     "source_url": "https://raw.githubusercontent.com/dan-beranek/dio-odi-reference-model/main/metadata/keywords.json",
     "snapshot_path": "metadata/keyword-registry.snapshot.json"
