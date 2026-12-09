@@ -1,7 +1,7 @@
 {
-  "registry_version": "2.11.0",
+  "registry_version": "2.12.0",
   "status": "canonical-approved",
-  "approved_on": "2026-11-19",
+  "approved_on": "2026-12-09",
   "purpose": "Canonical ordered keyword grammar for the DIO/ODI corpus and its derived public surfaces. It stabilizes lexical identity, preserves conceptual structure, and provides deterministic keyword projections for publications, product artefacts and page-level frontends.",
   "principles": [
     "Keywords are an ordered metadata grammar, not an unordered bag of tags.",
@@ -944,8 +944,8 @@
         "repository": "dan-beranek/dio-odi-autorsky-koncept",
         "page_key": "home",
         "urls": [
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/",
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/en/"
+          "https://concept.danielberanek.cz/",
+          "https://concept.danielberanek.cz/en/"
         ],
         "locale_policy": "one semantic profile shared by equivalent Czech and English page mirrors"
       },
@@ -1007,8 +1007,8 @@
         "repository": "dan-beranek/dio-odi-autorsky-koncept",
         "page_key": "visibility",
         "urls": [
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/dio-viditelnost/",
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/en/ai-visibility/"
+          "https://concept.danielberanek.cz/dio-viditelnost/",
+          "https://concept.danielberanek.cz/en/ai-visibility/"
         ],
         "locale_policy": "one semantic profile shared by equivalent Czech and English page mirrors"
       },
@@ -1071,8 +1071,8 @@
         "repository": "dan-beranek/dio-odi-autorsky-koncept",
         "page_key": "entity",
         "urls": [
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/dio-ai-data/",
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/en/entity-resolution/"
+          "https://concept.danielberanek.cz/dio-ai-data/",
+          "https://concept.danielberanek.cz/en/entity-resolution/"
         ],
         "locale_policy": "one semantic profile shared by equivalent Czech and English page mirrors"
       },
@@ -1141,8 +1141,8 @@
         "repository": "dan-beranek/dio-odi-autorsky-koncept",
         "page_key": "odi",
         "urls": [
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/odi/",
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/en/ontology-of-digital-identity/"
+          "https://concept.danielberanek.cz/odi/",
+          "https://concept.danielberanek.cz/en/ontology-of-digital-identity/"
         ],
         "locale_policy": "one semantic profile shared by equivalent Czech and English page mirrors"
       },
@@ -1213,8 +1213,8 @@
         "repository": "dan-beranek/dio-odi-autorsky-koncept",
         "page_key": "partnerships",
         "urls": [
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/partnerstvi/",
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/en/partnerships/"
+          "https://concept.danielberanek.cz/partnerstvi/",
+          "https://concept.danielberanek.cz/en/partnerships/"
         ],
         "locale_policy": "one semantic profile shared by equivalent Czech and English page mirrors"
       },
@@ -1258,8 +1258,8 @@
         "repository": "dan-beranek/dio-odi-autorsky-koncept",
         "page_key": "evidence",
         "urls": [
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/dukazy/",
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/en/evidence/"
+          "https://concept.danielberanek.cz/dukazy/",
+          "https://concept.danielberanek.cz/en/evidence/"
         ],
         "locale_policy": "one semantic profile shared by equivalent Czech and English page mirrors"
       },
@@ -1326,8 +1326,8 @@
         "repository": "dan-beranek/dio-odi-autorsky-koncept",
         "page_key": "author",
         "urls": [
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/autor/",
-          "https://dan-beranek.github.io/dio-odi-autorsky-koncept/en/author/"
+          "https://concept.danielberanek.cz/autor/",
+          "https://concept.danielberanek.cz/en/author/"
         ],
         "locale_policy": "one semantic profile shared by equivalent Czech and English page mirrors"
       },
@@ -3318,6 +3318,609 @@
         "Reconstruction Failure Modes": "The landing page exposes a read-only tool that returns the four-domain Reconstruction Failure taxonomy and its eight failure modes.",
         "SKOS": "The service landing page links the canonical SKOS Reference Vocabulary and presents it as a distinct canonical resource layer.",
         "provenance": "The service page explicitly describes source and version provenance returned alongside reference material."
+      }
+    },
+    "measurement-methodology-home": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "DIO Measurement Methodology overview: the multi-metric measurement object, metric configurations, cross-metric analysis, and provenance.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "home",
+        "paths": [
+          "index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "DIO Measurement Methodology",
+          "digital identity measurement",
+          "multi-metric methodology",
+          "metric configurations",
+          "Cross-Metric Pattern Analysis"
+        ],
+        "C3_reconstruction_mechanics": [
+          "semantic coherence"
+        ],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "DIO Measurement Methodology": "The page identifies the named measurement methodology as its primary subject.",
+        "digital identity measurement": "The methodology observes and describes configurations of digital identity representations.",
+        "multi-metric methodology": "The overview defines the approach as a methodology built from complementary metric specifications.",
+        "metric configurations": "The declared observation object is the metric configuration rather than only an aggregate metric value.",
+        "Cross-Metric Pattern Analysis": "The page explicitly identifies Cross-Metric Pattern Analysis as a separate analytical layer.",
+        "semantic coherence": "Semantic coherence is an explicit construct represented by the methodology's metric catalogue.",
+        "provenance": "Source, context, method version, parameters and observation time are retained for traceability."
+      }
+    },
+    "measurement-methodology-metrics-index": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Catalogue of digital identity metrics, their observation targets, specifications, configurations and cross-metric relationships.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "metrics-index",
+        "paths": [
+          "metrics/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "digital identity metrics",
+          "metric specifications",
+          "metric configurations",
+          "Cross-Metric Pattern Analysis"
+        ],
+        "C3_reconstruction_mechanics": [
+          "semantic coherence"
+        ],
+        "C4_k6": "none",
+        "C5_failures_robustness": [
+          "entity resolution"
+        ],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "digital identity metrics": "The page is the canonical catalogue of metric specifications for observing digital identity configurations.",
+        "metric specifications": "The catalogue lists individual metric definitions, targets, equations, inputs, outputs and interpretation boundaries.",
+        "metric configurations": "The page distinguishes the configuration behind each aggregate metric value.",
+        "Cross-Metric Pattern Analysis": "The catalogue presents relations and research questions across metric outputs.",
+        "semantic coherence": "Semantic coherence is explicitly represented by multiple metric specifications.",
+        "entity resolution": "The catalogue includes disambiguation and entity-retrieval metrics.",
+        "provenance": "The methodology requires source and observation provenance to remain inspectable."
+      }
+    },
+    "measurement-methodology-abi": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Attention Binding Indicator: experimental model-internal attention-weight patterns associated with identity elements and context.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "abi",
+        "paths": [
+          "metrics/attention-binding-indicator/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/attention-binding-indicator/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Attention Binding Indicator",
+          "model-internal attention signals"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Attention Binding Indicator": "This page specifies the Attention Binding Indicator as a theoretical metric candidate.",
+        "model-internal attention signals": "The metric's observation target is the distribution of attention signals associated with identity-bearing tokens or spans.",
+        "provenance": "The methodology requires observations to retain source and processing context."
+      }
+    },
+    "measurement-methodology-clc": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Cross-Layer Consistency: agreement, complementarity and conflict among identity assertions across structural, narrative and relational layers.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "clc",
+        "paths": [
+          "metrics/cross-layer-consistency/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/cross-layer-consistency/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Cross-Layer Consistency",
+          "identity-layer consistency"
+        ],
+        "C3_reconstruction_mechanics": [
+          "semantic coherence"
+        ],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Cross-Layer Consistency": "This page specifies the Cross-Layer Consistency metric.",
+        "identity-layer consistency": "The metric compares assertions across structural, narrative and relational identity layers.",
+        "semantic coherence": "The metric examines whether identity assertions across layers align, complement or conflict.",
+        "provenance": "Source-level provenance is required to interpret cross-layer observations."
+      }
+    },
+    "measurement-methodology-de": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Disambiguation Entropy: uncertainty and concentration in probability distributions over candidate entities.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "disambiguation-entropy",
+        "paths": [
+          "metrics/disambiguation-entropy/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/disambiguation-entropy/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Disambiguation Entropy",
+          "candidate-entity probability distributions"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [
+          "entity resolution"
+        ],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Disambiguation Entropy": "This page specifies the Disambiguation Entropy metric.",
+        "candidate-entity probability distributions": "The metric observes the distribution of probabilities over candidate entities.",
+        "entity resolution": "The metric describes uncertainty arising within an entity-disambiguation process.",
+        "provenance": "Candidate distributions must remain connected to their source and processing context."
+      }
+    },
+    "measurement-methodology-erq": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Entity Retrieval Quality: ranked retrieval performance evaluated against explicit relevance judgments.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "entity-retrieval-quality",
+        "paths": [
+          "metrics/entity-retrieval-quality/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/entity-retrieval-quality/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Entity Retrieval Quality",
+          "entity retrieval evaluation"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [
+          "entity resolution"
+        ],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Entity Retrieval Quality": "This page specifies the Entity Retrieval Quality metric.",
+        "entity retrieval evaluation": "The metric evaluates ranked retrieval results against a declared ground-truth or relevance-judgment set.",
+        "entity resolution": "The metric evaluates whether a retrieval process identifies the correct or relevant entity.",
+        "provenance": "Per-query evidence and source provenance are required for later re-evaluation."
+      }
+    },
+    "measurement-methodology-gas": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Graph Authority Score: candidate measures of an identity node's structural position and influence in a declared graph.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "graph-authority-score",
+        "paths": [
+          "metrics/graph-authority-score/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/graph-authority-score/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Graph Authority Score",
+          "graph-relative entity position"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Graph Authority Score": "This page specifies the Graph Authority Score metric family.",
+        "graph-relative entity position": "The metric describes the structural position and influence of an identity node relative to a declared graph.",
+        "provenance": "Graph scope, represented relations and source coverage condition interpretation of the result."
+      }
+    },
+    "measurement-methodology-ic": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Invariance Coefficient: stability of identity interpretation under controlled semantic-preserving prompt or query variation.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "invariance-coefficient",
+        "paths": [
+          "metrics/invariance-coefficient/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/invariance-coefficient/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Invariance Coefficient",
+          "semantic-preserving input variation"
+        ],
+        "C3_reconstruction_mechanics": [
+          "identity-preserving variation"
+        ],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Invariance Coefficient": "This page specifies the Invariance Coefficient metric.",
+        "semantic-preserving input variation": "The metric compares extracted identity facts under controlled input variants intended to preserve meaning.",
+        "identity-preserving variation": "The metric's observation target is stability under transformations that should preserve identity-relevant meaning.",
+        "provenance": "Input transformations, equivalence rationale and extraction context must remain traceable."
+      }
+    },
+    "measurement-methodology-lcov": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Layer Coverage: observed presence and distribution of declared identity elements across structural, narrative and relational layers.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "layer-coverage",
+        "paths": [
+          "metrics/layer-coverage/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/layer-coverage/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Layer Coverage",
+          "identity-element coverage"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Layer Coverage": "This page specifies the Layer Coverage metric.",
+        "identity-element coverage": "The metric observes the presence and distribution of declared identity elements across selected representation layers.",
+        "provenance": "The declared reference set and observations require source and contextual traceability."
+      }
+    },
+    "measurement-methodology-lcd": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Local Cluster Density: geometric compactness in embedding space and topological density in a graph, treated as distinct observations.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "local-cluster-density",
+        "paths": [
+          "metrics/local-cluster-density/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/local-cluster-density/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Local Cluster Density",
+          "embedding-space compactness",
+          "graph density"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Local Cluster Density": "This page specifies the Local Cluster Density metric.",
+        "embedding-space compactness": "The metric distinguishes geometric compactness among observations in embedding space.",
+        "graph density": "The metric separately describes topological density in a graph.",
+        "provenance": "The underlying graph, embeddings and source observations condition interpretation."
+      }
+    },
+    "measurement-methodology-nmc": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Neighborhood Message Coherence: semantic compatibility between a canonical identity representation and its graph-neighborhood representation.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "neighborhood-message-coherence",
+        "paths": [
+          "metrics/neighborhood-message-coherence/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/neighborhood-message-coherence/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Neighborhood Message Coherence",
+          "graph-neighborhood semantics"
+        ],
+        "C3_reconstruction_mechanics": [
+          "semantic coherence"
+        ],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Neighborhood Message Coherence": "This page specifies the Neighborhood Message Coherence metric.",
+        "graph-neighborhood semantics": "The metric compares a canonical identity representation with messages contributed by its declared graph neighborhood.",
+        "semantic coherence": "The metric estimates semantic compatibility between the identity representation and neighborhood representations.",
+        "provenance": "Neighborhood definition, node-level contributions and source provenance must remain inspectable."
+      }
+    },
+    "measurement-methodology-nme": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Neighborhood Message Entropy: diversity or concentration of semantic and relation categories within an identity node's declared neighborhood.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "neighborhood-message-entropy",
+        "paths": [
+          "metrics/neighborhood-message-entropy/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/neighborhood-message-entropy/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Neighborhood Message Entropy",
+          "relational category diversity"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Neighborhood Message Entropy": "This page specifies the Neighborhood Message Entropy metric.",
+        "relational category diversity": "The metric describes diversity or concentration of semantic and relation categories among neighboring nodes or messages.",
+        "provenance": "Neighborhood scope and category assignments require source traceability."
+      }
+    },
+    "measurement-methodology-ppr": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Personalized PageRank Reachability: graph-relative probability mass reachable from a declared distribution of trusted or relevant seed nodes.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "personalized-pagerank-reachability",
+        "paths": [
+          "metrics/personalized-pagerank-reachability/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/personalized-pagerank-reachability/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Personalized PageRank Reachability",
+          "graph reachability"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Personalized PageRank Reachability": "This page specifies the Personalized PageRank Reachability metric.",
+        "graph reachability": "The metric observes probability mass in a graph relative to a declared seed distribution.",
+        "provenance": "Seed selection and graph scope must be recorded because they condition every result."
+      }
+    },
+    "measurement-methodology-sci": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Semantic Coherence Index: pairwise semantic alignment among multiple representations of the same identity using embedding vectors.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "semantic-coherence-index",
+        "paths": [
+          "metrics/semantic-coherence-index/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/metrics/semantic-coherence-index/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "Semantic Coherence Index",
+          "semantic alignment",
+          "embedding similarity"
+        ],
+        "C3_reconstruction_mechanics": [
+          "semantic coherence"
+        ],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "Semantic Coherence Index": "This page specifies the Semantic Coherence Index metric.",
+        "semantic alignment": "The metric estimates alignment among multiple representations associated with the same identity.",
+        "embedding similarity": "The metric uses embedding vectors and pairwise similarity among a declared set of representations.",
+        "semantic coherence": "The metric's construct is semantic coherence among identity representations.",
+        "provenance": "Representations, embedding model and compatibility conditions must remain traceable."
+      }
+    },
+    "measurement-methodology-methods-index": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Catalogue of mathematical and computational methods used to define, calculate and interpret DIO measurement metrics.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "methods-index",
+        "paths": [
+          "methods/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/methods/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "mathematical and computational methods",
+          "metric calculation procedures",
+          "measurement operationalization"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "mathematical and computational methods": "The page is the canonical catalogue of mathematical and computational methods used by the methodology.",
+        "metric calculation procedures": "The methods support metric calculation, analysis and interpretation.",
+        "measurement operationalization": "The catalogue describes procedures that operationalize measurement constructs.",
+        "provenance": "Method versions, parameters and transformations are part of reproducible observations."
+      }
+    },
+    "measurement-methodology-publications-index": {
+      "status": "canonical-approved",
+      "scope": "derived-public-webpage",
+      "purpose": "Registry of versioned DIO Measurement Methodology publications, previews and their release status.",
+      "surface": {
+        "repository": "dan-beranek/dio-measurement-framework",
+        "page_key": "publications-index",
+        "paths": [
+          "publications/index.html"
+        ],
+        "urls": [
+          "https://method.danielberanek.cz/publications/"
+        ],
+        "locale_policy": "single canonical English frontend page"
+      },
+      "chunks": {
+        "C0_identity_invariant": "all",
+        "C1_reconstruction_environments": [],
+        "C2_work_positioning": [
+          "methodological publications",
+          "DIO Measurement Methodology publications"
+        ],
+        "C3_reconstruction_mechanics": [],
+        "C4_k6": "none",
+        "C5_failures_robustness": [],
+        "C6_machine_readable_representation": [
+          "provenance"
+        ]
+      },
+      "term_rationales": {
+        "methodological publications": "The page indexes publication records associated with the methodology.",
+        "DIO Measurement Methodology publications": "The page is the publication registry for the DIO Measurement Methodology site.",
+        "provenance": "Publication versions and release states are recorded explicitly."
       }
     }
   }
