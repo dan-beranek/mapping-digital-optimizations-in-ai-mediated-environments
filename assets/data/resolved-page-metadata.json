@@ -96,7 +96,8 @@
         "Identity Collapse": "The page explicitly names identity collapse as a risk caused by ambiguity, weak distinction, and conflation.",
         "Semantic Vulnerability": "The page explicitly names semantic vulnerability as susceptibility to unverified, conflicting, or manipulated context.",
         "provenance": "The map explicitly relates its diagnosis to provenance and identifies provenance among the relevant DIO/ODI dimensions."
-      }
+      },
+      "headline": "Mapping Digital Optimizations in AI-Mediated Environments"
     }
   ]
 }
