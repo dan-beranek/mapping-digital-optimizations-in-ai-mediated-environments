@@ -7,9 +7,9 @@
   "keyword_registry": {
     "repository": "dan-beranek/dio-odi-reference-model",
     "path": "metadata/keywords.json",
-    "registry_version": "2.13.0",
+    "registry_version": "2.13.6",
     "status": "canonical-approved",
-    "sha256": "a806cc623ffe15f516ec2778c9903b41aed051cdda601dcb1637d36f6590c8a9",
+    "sha256": "68984464e5817eebd13e81edfcf07a0d729e9340fdcbc832333dfbb7cc6dd1d3",
     "source": "https://raw.githubusercontent.com/dan-beranek/dio-odi-reference-model/main/metadata/keywords.json",
     "source_url": "https://raw.githubusercontent.com/dan-beranek/dio-odi-reference-model/main/metadata/keywords.json",
     "snapshot_path": "metadata/keyword-registry.snapshot.json"
@@ -28,6 +28,7 @@
         "entity_type": "WebPage",
         "entity_url": "https://dan-beranek.github.io/mapping-digital-optimizations-in-ai-mediated-environments/"
       },
+      "headline": "Mapping Digital Optimizations in AI-Mediated Environments",
       "chunk_selectors": {
         "C0_identity_invariant": "all",
         "C1_reconstruction_environments": [
@@ -45,7 +46,7 @@
           "distributed representational state",
           "semantic coherence"
         ],
-        "C4_k6": "none",
+        "C4_semantic_connectome": "none",
         "C5_failures_robustness": [
           "entity resolution",
           "Semantic Fragmentation",
