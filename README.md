@@ -17,6 +17,10 @@ The current archived Reference Model release is v0.9.0. It integrates the SKOS-f
 The Reference Vocabulary supplies the canonical concept layer underlying this interpretive map; the map itself remains a secondary synthesis of optimization practices in AI-mediated environments.
 ---
 
+## Homepage identity
+
+The landing-page H1 follows the shared [DIO/ODI Project Landing-Page Identity and H1 Guidance](https://github.com/dan-beranek/dio-odi-reference-model/blob/main/docs/project-landing-page-identity-and-h1-guidance.md). The heading identifies this map as the page's focal resource; the guidance does not require every page to repeat the website name or impose a fixed prefix pattern.
+
 ## Status and role
 
 This repository contains a curated, revised visual presentation derived from an AI-assisted analytical draft generated in Qwen Studio. It is a secondary interpretive map within the broader DIO/ODI network of meanings. It is not the primary DIO publication, not a replacement for the DIO conceptual framework, and not an empirical validation of DIO or ODI.
