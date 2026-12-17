@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 REPOSITORY="dan-beranek/mapping-digital-optimizations-in-ai-mediated-environments"
 REGISTRY_URL="https://raw.githubusercontent.com/dan-beranek/dio-odi-reference-model/main/metadata/keywords.json"
 SNAPSHOT=ROOT/"metadata/keyword-registry.snapshot.json"
-CHUNK_ORDER=["C0_identity_invariant","C1_reconstruction_environments","C2_work_positioning","C3_reconstruction_mechanics","C4_k6","C5_failures_robustness","C6_machine_readable_representation"]
+CHUNK_ORDER=["C0_identity_invariant","C1_reconstruction_environments","C2_work_positioning","C3_reconstruction_mechanics","C4_semantic_connectome","C5_failures_robustness","C6_machine_readable_representation"]
 MARKER='data-dio-odi-generated="page-keyword-metadata"'
 def load_registry():
     try:
